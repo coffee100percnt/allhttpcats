@@ -1,6 +1,6 @@
 # All HTTP Cats
 
-HTTP.cat status images.
+HTTP.cat status images. (last updated 13th July 2026)
 
 ![100 Continue](https://http.cat/100)
 ![101 Switching Protocols](https://http.cat/101)
